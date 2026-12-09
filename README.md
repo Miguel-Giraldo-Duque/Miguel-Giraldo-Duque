@@ -8,7 +8,7 @@ Buenos Aires · Spanish / English · open to forward-deployed roles.
 
 *ES: agentes, MCP y grafos, con la interfaz Next.js incluida.*
 
-[Portfolio](https://www.miguelgd.com/en) · [LinkedIn](https://www.linkedin.com/in/miguel-giraldo-duque/) · [miguelgiradu@gmail.com](mailto:miguelgiradu@gmail.com)
+[Portfolio](https://www.miguelgd.com/en) · [LinkedIn](https://www.linkedin.com/in/miguel-giraldo-duque-fde/) · [miguelgiradu@gmail.com](mailto:miguelgiradu@gmail.com)
 
 ## Stack
 
