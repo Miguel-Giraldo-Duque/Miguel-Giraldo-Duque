@@ -10,6 +10,18 @@ Buenos Aires · Spanish / English · open to forward-deployed roles.
 
 [Portfolio](https://www.miguelgd.com/en) · [LinkedIn](https://www.linkedin.com/in/miguel-giraldo-duque-fde/) · [miguelgiradu@gmail.com](mailto:miguelgiradu@gmail.com)
 
+## Mi prior bonsai
+
+<p align="center">
+  <img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/egorthinks/git-bonsai"><img src="https://img.shields.io/badge/🌳_grown_with-git--bonsai-2ea44f" alt="grown with git-bonsai" /></a>
+</p>
+
+Grown from my GitHub history with [git-bonsai](https://github.com/egorthinks/git-bonsai) — deterministic pixel-art that keeps growing as I keep committing.
+
 ## Stack
 
 - **Product:** Next.js, React, TypeScript, Node.js
